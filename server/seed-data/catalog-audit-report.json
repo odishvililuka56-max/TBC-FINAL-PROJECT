@@ -1,0 +1,55 @@
+{
+  "catalogTotal": 1832,
+  "sourceFiles": {
+    "components.json": 100,
+    "expanded-products.json": 1732
+  },
+  "uniqueSlugs": 1832,
+  "productsWithImageUrl": 1832,
+  "productsWithoutImageUrl": 0,
+  "imageMatchTypes": {
+    "product-reference": 337,
+    "representative-image": 1495
+  },
+  "uniqueImageUrls": 52,
+  "discountedProducts": 15,
+  "discountedSlugs": [
+    "amd-ryzen-7-7800x3d",
+    "intel-core-i5-14600kf",
+    "nvidia-rtx-4070-super-12gb",
+    "msi-pro-b650m-a-wifi",
+    "corsair-vengeance-32gb-ddr5-6000",
+    "samsung-990-evo-1tb-nvme",
+    "corsair-rm750e-750w-gold",
+    "nzxt-h5-flow",
+    "deepcool-ak400",
+    "asus-tuf-rtx-4080-super-16gb",
+    "samsung-990-pro-2tb-nvme",
+    "keychron-k8-pro",
+    "logitech-g-pro-x-superlight-2",
+    "hyperx-cloud-iii",
+    "elgato-stream-deck-mini"
+  ],
+  "categoryCounts": {
+    "CASE": 108,
+    "COOLER": 107,
+    "CPU": 32,
+    "FAN": 106,
+    "GPU": 213,
+    "HEADSET": 102,
+    "KEYBOARD": 103,
+    "MONITOR": 185,
+    "MOTHERBOARD": 130,
+    "MOUSE": 103,
+    "OTHER": 100,
+    "PERIPHERAL": 103,
+    "PSU": 108,
+    "RAM": 160,
+    "STORAGE": 172
+  },
+  "notes": [
+    "Seed prices and stock quantities are demo estimates; replace with verified shop data before taking real orders.",
+    "Representative images are real product/family reference photos but may not match the exact SKU, revision, or color.",
+    "Image reuse permissions were not verified; obtain permission or an authorized image feed before commercial deployment."
+  ]
+}

@@ -1,0 +1,418 @@
+[
+  {
+    "key": "amd_cpu",
+    "imageUrl": "https://www.techspot.com/articles-info/2615/images/2023-01-30-image-3.jpg",
+    "sourceUrl": "https://www.techspot.com/review/2615-ryzen-7600-vs-ryzen-5600/",
+    "attribution": "TechSpot product photo",
+    "productFamily": "AMD Ryzen 5 7600 CPU",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "amd_7800x3d",
+    "imageUrl": "https://cdnbase.comfy.ua/media/catalog/product/1/_/1_270_25.jpg",
+    "sourceUrl": "https://comfy.ua/ua/processor-amd-ryzen-7-7800x3d-100-100000910wof.html",
+    "attribution": "COMFY product photo",
+    "productFamily": "AMD Ryzen 7 7800X3D",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "intel_14600",
+    "imageUrl": "https://c.dns-shop.ru/thumb/st4/fit/1200/1200/c2b9aa6451dd76aa84383e6aaa2f5c03/q85_73d7fc12596fb0b94bf14b444955c7445c1b3a0bb99a85f582bb9f411cb5a27a.jpg",
+    "sourceUrl": "https://dns-shop.ge/ka/product/3e2b868e7233ed20/cpu-intel-core-i5-14600kf-box/",
+    "attribution": "DNS Shop product photo",
+    "productFamily": "Intel Core i5-14600KF",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "intel_ultra7",
+    "imageUrl": "https://cdn.visaovip.com/img/prod/processador-intel-core-ultra-7-265k-socket-lga-1851-30mb/48620/686254.jpg",
+    "sourceUrl": "https://www.visaovip.com/prod/cpu-intel/processador-intel-core-ultra-7-265k-socket-lga-1851-30mb/48620/",
+    "attribution": "VisaoVip product photo",
+    "productFamily": "Intel Core Ultra 7 265K",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "gpu_asus4060",
+    "imageUrl": "https://dlcdnwebimgs.asus.com/gain/2257afdb-0dad-4b27-a4ce-eac757cdeb67/",
+    "sourceUrl": "https://www.asus.com/us/motherboards-components/graphics-cards/dual/dual-rtx4060-8g/",
+    "attribution": "ASUS product image",
+    "productFamily": "ASUS Dual GeForce RTX 4060",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "gpu_msi4070ti",
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/Geen7Dfp9HhrgpgqsdxacE-1920-80.jpg",
+    "sourceUrl": "https://www.msi.com/Graphics-Card/GeForce-RTX-4070-Ti-SUPER-16G-VENTUS-3X/Overview",
+    "attribution": "PC Gamer product photo",
+    "productFamily": "MSI GeForce RTX 4070 Ti SUPER Ventus 3X",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "gpu_asus4080s",
+    "imageUrl": "https://cdn.cclonline.com/cdn-cgi/image/width%3D2000/images/avante/TUF-RTX4080S-O16G-GAMING.jpg",
+    "sourceUrl": "https://www.cclonline.com/tuf-rtx4080s-o16g-gaming-asus-graphics-card-438542/",
+    "attribution": "CCL Computers product photo",
+    "productFamily": "ASUS TUF RTX 4080 SUPER",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "gpu_gigabyte4080s",
+    "imageUrl": "https://mehtabrothers.in/cdn/shop/files/gv-n408swf3-16gd-image-main-600x600_result.webp?v=1761235471",
+    "sourceUrl": "https://mehtabrothers.in/products/gigabyte-rtx-4080-super-windforce-16gb-nvidia-graphic-card",
+    "attribution": "Mehta Brothers product photo",
+    "productFamily": "Gigabyte RTX 4080 SUPER Windforce",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "gpu_palit5090",
+    "imageUrl": "/images/products/palit-rtx-5090-gamerock.png",
+    "sourceUrl": "https://www.ollo.it/palit-geforce-rtx-5090-gamerock-nvidia-32-gb-gddr7/p_934666",
+    "attribution": "Local product photo; original source in attribution file",
+    "productFamily": "Palit RTX 5090 GameRock",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "gpu_sapphire7900",
+    "imageUrl": "https://s13emagst.akamaized.net/products/53100/53099368/images/res_438707c1f9c3c237471bdbe84d759554.jpg",
+    "sourceUrl": "https://www.emag.ro/placa-video-amd-sapphire-radeontm-rx-7900xtx-nitro-vapor-x-24gb-gddr6-384-bit-11322-01-40g/pd/D5KPF5MBM/",
+    "attribution": "eMAG product photo",
+    "productFamily": "Sapphire Nitro+ Radeon RX 7900 XTX",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "mb_msi_b650",
+    "imageUrl": "https://www.wiredzone.it/76284-medium_default/msi-mag-b650-tomahawk-wifi-amd-b650-mainboard-am5.jpg",
+    "sourceUrl": "https://www.wiredzone.it/amd-schede-madri/37724-msi-mag-b650-tomahawk-wifi-amd-b650-mainboard-am5-4711377010153.html",
+    "attribution": "Wiredzone product photo",
+    "productFamily": "MSI MAG B650 Tomahawk WiFi",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "mb_asus_rog",
+    "imageUrl": "https://switchtechnology.pt/switch-cont/uploads/2023/03/90mb1bq0-m0eay0-1200x1200.jpg",
+    "sourceUrl": "https://switchtechnology.pt/produto/motherboard-atx-asus-rog-strix-b650e-f-gaming-wifi/",
+    "attribution": "Switch Technology product photo",
+    "productFamily": "ASUS ROG Strix B650E-F",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "mb_asus_b760",
+    "imageUrl": "https://merlinhardver.hu/img/products/20230104224719-mbas-679_mbas_679_01_800x800.jpg",
+    "sourceUrl": "https://merlinhardver.hu/termek-reszletek/asus-tuf-gaming-b760m-plus-d4-intel-1700-ddr4-90mb1di0-m0eay0-127438",
+    "attribution": "Merlinhardver product photo",
+    "productFamily": "ASUS TUF Gaming B760M-Plus D4",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "mb_gigabyte_x670",
+    "imageUrl": "https://igamingcomputer.com.au/cdn/shop/products/gigabyte-x670-aorus-elite-ax-am5-atx-desktop-motherboard-aorus-494507.jpg?v=1674009489",
+    "sourceUrl": "https://igamingcomputer.com.au/products/gigabyte-x670-aorus-elite-ax-am5-atx-desktop-motherboard",
+    "attribution": "iGaming Computer product photo",
+    "productFamily": "Gigabyte X670 AORUS Elite AX",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "ram_corsair",
+    "imageUrl": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/693901/large/Kit-De-Mem-ria-Para-PC-Corsair-Vengeance-32gb-6000mhz-2x16gb-Ddr5-Cmk32gx5m2e6000c36-5823-_1762281527.webp",
+    "sourceUrl": "https://www.kabum.com.br/produto/693901/kit-de-memoria-para-pc-corsair-vengeance-32gb-6000mhz-2x16gb-ddr5",
+    "attribution": "KaBuM product photo",
+    "productFamily": "Corsair Vengeance DDR5",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "ram_kingston",
+    "imageUrl": "https://api.adashop.ge/images/products/69ae7e0268813c4aa0ff46fa.jpeg",
+    "sourceUrl": "https://adashop.ge/product/operatiuli-mekhsiereba-64gb-ddr5-5600mhz-kingston-fury-beast-kf556c36bbek2-64-2",
+    "attribution": "ADASHOP product photo",
+    "productFamily": "Kingston Fury Beast DDR5",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "ram_gskill",
+    "imageUrl": "https://gamescorner.bh/cdn/shop/files/3_bbf59972-1373-4478-936b-7c6814776cb4.jpg?v=1776248328",
+    "sourceUrl": "https://gamescorner.bh/products/g-skill-trident-z5-neo-rgb-32gb-2x16gb",
+    "attribution": "Games Corner product photo",
+    "productFamily": "G.Skill Trident Z5 Neo RGB",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "ram_crucial",
+    "imageUrl": "/images/products/ram-crucial-ddr4.jpg",
+    "sourceUrl": "",
+    "attribution": "Existing local product photo",
+    "productFamily": "Crucial desktop RAM",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "storage_samsung990",
+    "imageUrl": "https://cdn.hstatic.net/products/200000837185/ssd-samsung-990-pro-pcie-gen-4-0__1__8288631e4bb644d8be514c3c6062a474_master.png",
+    "sourceUrl": "https://xgear.net/products/ssd-samsung-990-pro-1tb-nvme",
+    "attribution": "XGear product photo",
+    "productFamily": "Samsung 990 PRO NVMe SSD",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "storage_kingston_nv2",
+    "imageUrl": "https://proline.pl/pic_exp/snv2s-1000g_1.jpg",
+    "sourceUrl": "https://proline.pl/dysk-kingston-ssd-nv2-1tb-m-2-pcie-nvme-gen4-snv2s-1000g-p8115268",
+    "attribution": "Proline product photo",
+    "productFamily": "Kingston NV2 1TB NVMe SSD",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "storage_seagate",
+    "imageUrl": "https://bizweb.dktcdn.net/thumb/1024x1024/100/443/218/products/seagate-barracuda-3-5-2tb-1-448b33e7-d160-4ba7-afd0-2722d82304ba-1.png?v=1746854700240",
+    "sourceUrl": "https://techspace.vn/hdd-seagate-barracuda-2tb-3-5-inch-sata-iii-256mb-cache-7200rpm-st2000dm008",
+    "attribution": "TechSpace product photo",
+    "productFamily": "Seagate BarraCuda 2TB HDD",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "storage_samsung870",
+    "imageUrl": "https://images.samsung.com/kdp/goods/2021/01/06/910e806e-dce4-4706-a94f-8748bf90190e.png",
+    "sourceUrl": "https://www.samsung.com/sec/memory-storage/MZ-77E1T0BW-d2c/MZ-77E1T0BW/",
+    "attribution": "Samsung product image",
+    "productFamily": "Samsung 870 EVO SATA SSD",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "storage_wdblack",
+    "imageUrl": "https://resources.ptec.pt/images/products/IAIDSO0634_ImgAdi1.jpg",
+    "sourceUrl": "https://ptec.pt/produto/wd-black-sn850x-wds200t2x0e-ssd-2tb-pcie-gen4-nvme",
+    "attribution": "Ptec product photo",
+    "productFamily": "WD Black SN850X NVMe SSD",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "psu_corsair",
+    "imageUrl": "https://talospc.com/wp-content/uploads/2023/03/Corsair-RM850x-850W-001.jpg",
+    "sourceUrl": "https://talospc.com/product/corsair-rm850x-850w-psu/",
+    "attribution": "TalosPC product photo",
+    "productFamily": "Corsair RM850x PSU",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "psu_seasonic",
+    "imageUrl": "https://products.autobuy.tw/IA1307220066821_o.jpg",
+    "sourceUrl": "https://www.autobuy.tw/3c/prod_385852",
+    "attribution": "AutoBuy product photo",
+    "productFamily": "Seasonic Focus GX-850 PSU",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "psu_msi",
+    "imageUrl": "https://vishalperipherals.com/cdn/shop/files/81a3J4FPTfL._SL1500.jpg?v=1763635661",
+    "sourceUrl": "https://vishalperipherals.com/products/msi-650w-mag-a650bn-80-plus-bronze-smps",
+    "attribution": "Vishal Peripherals product photo",
+    "productFamily": "MSI MAG A650BN 650W PSU",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "case_nzxt",
+    "imageUrl": "https://img.terabyteshop.com.br/produto/g/gabinete-gamer-nzxt-h5-flow-mid-tower-vidro-temperado-atx-black-sem-fonte-com-2-fans-cc-h51fb-01_157707.jpg",
+    "sourceUrl": "https://www.terabyteshop.com.br/produto/23344/gabinete-gamer-nzxt-h5-flow",
+    "attribution": "Terabyte Shop product photo",
+    "productFamily": "NZXT H5 Flow case",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "case_deepcool",
+    "imageUrl": "https://www.adorama.com/images/Large/DCRCH37BKAG1_Color-Black.jpg",
+    "sourceUrl": "https://www.adorama.com/dcch370.html",
+    "attribution": "Adorama product photo",
+    "productFamily": "DeepCool CH370 case",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "case_corsair",
+    "imageUrl": "https://www.invidcomputers.com/images/000000000041309044388-base-4000d-airflow-config-Gallery-4000D-AF-BLACK-01.jpg",
+    "sourceUrl": "https://www.invidcomputers.com/gabinete-corsair-4000d-airflow-mid-tower-tg-fan-x2-black-1904",
+    "attribution": "Invid Computers product photo",
+    "productFamily": "Corsair 4000D Airflow case",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "case_lianli",
+    "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/81ko95hBflL.jpg",
+    "sourceUrl": "https://www.whizz.co.ke/product/17160352/lian-li-lancool-216-mid-tower-case-with-high-cooling-performance/",
+    "attribution": "Whizz product photo",
+    "productFamily": "Lian Li Lancool 216 case",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "cooler_noctua",
+    "imageUrl": "https://cdn.mwave.com.au/images/400/AB55040.jpg",
+    "sourceUrl": "https://www.mwave.com.au/product/noctua-nhd15-multisocket-pwm-cpu-cooler-ab55040",
+    "attribution": "Mwave product photo",
+    "productFamily": "Noctua NH-D15 cooler",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "cooler_deepcool",
+    "imageUrl": "https://gomagcdn.ro/domains3/probitz.ro/files/product/large/cpu-cooler-deepcool-ak400-199919.jpg",
+    "sourceUrl": "https://www.probitz.ro/pc-componente-software/cpu-cooler-deepcool-ak400.html",
+    "attribution": "Probitz product photo",
+    "productFamily": "DeepCool AK400 cooler",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "cooler_arctic",
+    "imageUrl": "https://gplaybg.ro/UserFiles/Product/gallery_1/liquid-freezer-iii-360-black-g01.png",
+    "sourceUrl": "https://gplaybg.ro/arctic-liquid-freezer-iii-360-1",
+    "attribution": "Gplay product photo",
+    "productFamily": "ARCTIC Liquid Freezer III 360",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "fan_arctic",
+    "imageUrl": "https://img.danawa.com/prod_img/500000/587/547/img/9547587_1.jpg?_v=20210602163042",
+    "sourceUrl": "https://prod.danawa.com/info/?pcode=9547587",
+    "attribution": "Danawa product photo",
+    "productFamily": "ARCTIC P12 PWM PST fan",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "fan_noctua",
+    "imageUrl": "https://media.ldlc.com/r1600/ld/products/00/04/94/42/LD0004944243_2.jpg",
+    "sourceUrl": "https://www.ldlc.com/en/product/PB00252879.html",
+    "attribution": "LDLC product photo",
+    "productFamily": "Noctua NF-A12x25 fan",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "monitor_lg",
+    "imageUrl": "https://www.lg.com/content/dam/channel/wcms/sa_en/images/monitors/gaming/27gp850-b_ami_emgf_sa_en_c/27GP850-B_AMI_EMGF_SA_EN_C-450x450.jpg",
+    "sourceUrl": "https://www.lg.com/sa_en/monitors/gaming/27gp850-b/",
+    "attribution": "LG product image",
+    "productFamily": "LG UltraGear 27GP850-B monitor",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "monitor_samsung",
+    "imageUrl": "https://ic.jimms.fi/product/4/5/574944-ig800gg.jpg",
+    "sourceUrl": "https://www.jimms.fi/fi/Product/Show/213588",
+    "attribution": "Jimms product photo",
+    "productFamily": "Samsung Odyssey G5 monitor",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "keyboard_keychron",
+    "imageUrl": "https://www.nebulapc.com.au/cdn/shop/files/0146925_0.jpg?v=1745819209",
+    "sourceUrl": "https://www.nebulapc.com.au/products/keychron-k8-pro-qmk-via-wireless-rgb-gateron-g-pro-mechanical-keyboard-red-switch-black",
+    "attribution": "Nebula PC product photo",
+    "productFamily": "Keychron K8 Pro keyboard",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "keyboard_logitech",
+    "imageUrl": "https://techpointperu.com/image/cache/catalog/2025/920-013131-800x800.jpg",
+    "sourceUrl": "https://techpointperu.com/teclado-logitech-pro-x-tkl-rapid-rgb-iluminado-negro-espanol.html",
+    "attribution": "TechPoint product photo",
+    "productFamily": "Logitech PRO X TKL keyboard",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "mouse_logitech",
+    "imageUrl": "https://www.maxgaming.fi/bilder/artiklar/28010.jpg?m=1692971556",
+    "sourceUrl": "https://www.maxgaming.fi/fi/langaton-hiiri/g-pro-x-superlight-2-4k-wireless-pelihiiri-musta",
+    "attribution": "MaxGaming product photo",
+    "productFamily": "Logitech G PRO X SUPERLIGHT 2 mouse",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "mouse_razer",
+    "imageUrl": "https://ecommerce.datablitz.com.ph/cdn/shop/products/0840272902998_800x.jpg?v=1677053197",
+    "sourceUrl": "https://ecommerce.datablitz.com.ph/products/razer-deathadder-v3-ultra-lightweight-ergonomic-esports-gaming-mouse-black",
+    "attribution": "DataBlitz product photo",
+    "productFamily": "Razer DeathAdder V3 mouse",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "headset_hyperx",
+    "imageUrl": "https://fr.hyperx.com/cdn/shop/files/hyperx_cloud_iii_black_66x0048_angle_4_2048x2048.jpg?v=1737449503",
+    "sourceUrl": "https://fr.hyperx.com/products/hyperx-cloud-iii-wired-gaming-headset",
+    "attribution": "HyperX product image",
+    "productFamily": "HyperX Cloud III headset",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "headset_logitech",
+    "imageUrl": "https://www.bigw.com.au/medias/sys_master/images/images/h2b/h7c/150698939449374.jpg",
+    "sourceUrl": "https://www.bigw.com.au/product/logitech-g-pro-x-2-lightspeed-wireless-gaming-headset-white-white/p/9902792657",
+    "attribution": "BIG W product photo",
+    "productFamily": "Logitech G PRO X 2 LIGHTSPEED headset",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "peripheral_elgato",
+    "imageUrl": "https://geartechs.com/cdn/shop/files/elgato-stream-deck-mini-angle.jpg?v=1765469173",
+    "sourceUrl": "https://geartechs.com/products/elgato-stream-deck-mini-compact-6-key-tactile-control-pad",
+    "attribution": "GearTechs product photo",
+    "productFamily": "Elgato Stream Deck Mini",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "peripheral_tplink",
+    "imageUrl": "https://rimage.ripley.com.pe/home.ripley/Attachment/MKP/115/PMP20001050773/full_image-1.jpeg",
+    "sourceUrl": "https://simple.ripley.com.pe/tp-link-adaptador-pcie-archer-txe75e-axe5400-wi-fi-6e-bluetooth-53-pmp20001050773",
+    "attribution": "Ripley product photo",
+    "productFamily": "TP-Link Archer TXE75E Wi-Fi 6E adapter",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "peripheral_mousepad",
+    "imageUrl": "https://store.altajit.com/cdn/shop/files/G640.webp?v=1767440015&width=810",
+    "sourceUrl": "https://store.altajit.com/products/logitech-g640-large-cloth-gaming-mouse-pad",
+    "attribution": "Altajit product photo",
+    "productFamily": "Logitech G640 mouse pad",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "other_apc",
+    "imageUrl": "https://images-na.ssl-images-amazon.com/images/I/61W1gGx0gNL.jpg",
+    "sourceUrl": "https://fado.vn/us/amazon/apc-ups-1000va-ups-battery-backup-and-surge-protector-bx1000m-backup-battery-power-supply-avr-dataline-protection-B06VY12HW4.html",
+    "attribution": "Fado product photo",
+    "productFamily": "APC Back-UPS UPS",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "other_cyberpower",
+    "imageUrl": "https://www.3ctown.com.tw/cimages/04/05/CyberPower_CP1500PFCLCDa-01.jpg",
+    "sourceUrl": "https://www.3ctown.com.tw/product_show.php?product_code=0000000079806",
+    "attribution": "3CTown product photo",
+    "productFamily": "CyberPower UPS",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "other_anker",
+    "imageUrl": "https://images.prom.ua/6754595987_w640_h640_hab-anker-a83d2.jpg",
+    "sourceUrl": "https://prom.ua/ua/p2682646946-hab-anker-a83d2.html",
+    "attribution": "Prom product photo",
+    "productFamily": "Anker USB-C hub",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "other_ergotron",
+    "imageUrl": "https://oaziscomputer.hu/images/products/12498_ergotron-lx-desk-mount-lcd-arm-black-45-241-224_1559239041.jpeg",
+    "sourceUrl": "https://oaziscomputer.hu/termek/12498/ergotron-lx-desk-mount-lcd-arm-black-45-241-224",
+    "attribution": "Oazis product photo",
+    "productFamily": "Ergotron LX monitor arm",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "other_ugreen",
+    "imageUrl": "https://web-pro-resources.s3.us-east-2.amazonaws.com/public/original-resources/product/921f3dfa-9a95-4900-947c-d5d3968282e9/image/cable-usb-c-1m-negrogris.jpg",
+    "sourceUrl": "https://www.todohogar.com/productos/ugreen-cable-usb-c-a-usb-c-de-aluminio-carga-rapida/3be75721-7b5c-49ac-9864-67b0e85385a3",
+    "attribution": "TodoHogar product photo",
+    "productFamily": "UGREEN USB-C cable",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  },
+  {
+    "key": "other_thermal",
+    "imageUrl": "https://http2.mlstatic.com/D_NQ_NP_738425-MLC74501721500_022024-O.webp",
+    "sourceUrl": "https://articulo.mercadolibre.cl/MLC-2283216482-pasta-termica-thermal-grizzly-kryonaut-1g-original-_JM",
+    "attribution": "Mercado Libre product photo",
+    "productFamily": "Thermal Grizzly Kryonaut thermal paste",
+    "usageNote": "Manufacturer/retailer product reference image. Reuse rights were not verified; obtain permission or an authorized feed before commercial public deployment."
+  }
+]

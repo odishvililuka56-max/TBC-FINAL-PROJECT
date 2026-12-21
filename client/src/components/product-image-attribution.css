@@ -1,0 +1,15 @@
+.product-image-attribution {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.3rem 0.65rem;
+  padding: 0.35rem 0.55rem;
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.35;
+}
+
+.product-image-attribution a {
+  color: var(--blue);
+  text-decoration: underline;
+}

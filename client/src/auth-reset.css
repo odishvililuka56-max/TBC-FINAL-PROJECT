@@ -1,0 +1,89 @@
+.forgot-link {
+  align-self: flex-end;
+  margin-top: -8px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.forgot-link a,
+.auth-switch a {
+  color: #2269b3;
+}
+
+.password-field {
+  position: relative;
+  display: block;
+  margin-top: 6px;
+}
+
+.auth-card .password-field input {
+  padding-right: 42px;
+}
+
+.password-visibility {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  padding: 4px;
+  border: 0;
+  background: transparent;
+  color: #718096;
+  cursor: pointer;
+  transform: translateY(-50%);
+}
+
+.strength-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: -8px;
+  color: #718096;
+  font-size: 10px;
+}
+
+.strength-track {
+  height: 5px;
+  flex: 1;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #e8edf3;
+}
+
+.strength-fill {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: #d45850;
+  transition: width 0.2s ease, background 0.2s ease;
+}
+
+.strength-1 { width: 25%; background: #d45850; }
+.strength-2 { width: 50%; background: #dd9c35; }
+.strength-3 { width: 75%; background: #71a94c; }
+.strength-4 { width: 100%; background: #1f9b72; }
+
+.contact-resend {
+  display: block;
+  margin: 16px auto 0;
+  padding: 6px;
+  border: 0;
+  background: transparent;
+  color: #2269b3;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.contact-resend:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 26px 20px;
+  }
+}
